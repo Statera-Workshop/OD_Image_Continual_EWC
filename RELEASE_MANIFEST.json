@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "cl_b_ewc_model.pth",
+      "run": "cl_b_ewc",
+      "sha256": "6165e64bbc120c27128268b50df8bd63e55aaf3c4ee0703022124419756fa3fb",
+      "bytes": 57833574
+    }
+  ]
+}
